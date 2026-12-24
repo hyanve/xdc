@@ -1,0 +1,8 @@
+// Copy this file to Config/Local.xcconfig (ignored by Git) and fill in your Apple Team ID
+// when building for physical iOS / macOS devices.
+//
+// Find your 10-character Team ID at:
+//   - Apple Developer Portal -> Membership details
+//   - Or Xcode -> Settings -> Accounts -> Manage Certificates / Team ID
+
+DEVELOPMENT_TEAM = YOUR_TEAM_ID

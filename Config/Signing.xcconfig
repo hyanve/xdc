@@ -1,0 +1,8 @@
+// Open-source default signing configuration.
+// Do NOT put your personal Apple Team ID directly in Xcode target settings.
+// Instead, copy Config/Local.xcconfig.example to Config/Local.xcconfig (gitignored)
+// and fill in DEVELOPMENT_TEAM there.
+
+DEVELOPMENT_TEAM =
+
+#include? "Local.xcconfig"
